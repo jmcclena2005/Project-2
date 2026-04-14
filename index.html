@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Final Film — Your trusted source for film news, reviews, and commentary.">
+    <title>Final Film — Filmmaker's Magazine</title>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;1,400&family=Montserrat:wght@400;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <title>Final Film — Filmmaker's Magazine</title>
+    <meta name="keywords" content="movies, film news, reviews, cinema">
+    <meta name="description" content="Final Film is your go-to source for the latest in film news, reviews, and industry insights. Stay updated on Hollywood trends and cinematic releases.">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="page-header" role="banner">
+        <span class="nav-logo">
+            <i class="fa-solid fa-film" aria-hidden="true"></i>
+            Final Film
+        </span>
+
+        <input type="checkbox" id="ham-toggle" class="ham-input" aria-hidden="true">
+        <label for="ham-toggle" class="ham-btn" aria-label="Toggle navigation menu">
+            <span></span><span></span><span></span>
+        </label>
+
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="index.html" class="nav-link active" aria-current="page">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="articles.html" class="nav-link">Articles</a>
+            <a href="categories.html" class="nav-link">Categories</a>
+            <a href="gallery.html" class="nav-link">Gallery</a>
+        </nav>
+
+        <a href="#" class="nav-cta">Subscribe</a>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero-section" aria-label="Hero banner">
+            <div class="hero-content">
+                <p class="hero-label">Final Film</p>
+                <h1 class="hero-title">Your final source for news in Cinema</h1>
+                <p class="hero-subtitle">Reviews. Trusted voices in the industry.</p>
+                <div class="hero-buttons">
+                    <a href="#featured" class="hero-button">
+                        Start Reading <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+                    <a href="about.html" class="hero-button-outline">Learn More</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURED ARTICLES -->
+        <section class="card-section" id="featured" aria-label="Featured articles">
+            <h2 class="section-title">Featured Articles</h2>
+            <div class="card-container">
+
+                <!-- Card 1 -->
+                <article class="card">
+                    <img
+                        src="assets/images/a8e58393b089b9ae573a06bf3e3068c9.jpg"
+                        alt="Marty Supreme poster featuring Timothée Chalamet"
+                        class="card-image">
+                    <div class="card-content">
+                        <span class="card-tag">Review</span>
+                        <h3 class="card-title">Marty Supreme</h3>
+                        <p class="card-description">Josh Safdie's latest sees Timothée Chalamet in career-best form — frenetic, funny, and unexpectedly moving.</p>
+                        <a href="articles.html" class="card-link">Read More <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="card">
+                    <img
+                        src="assets/images/One-Battle-After-Another.jpg"
+                        alt="One Battle After Another poster featuring Leonardo DiCaprio"
+                        class="card-image">
+                    <div class="card-content">
+                        <span class="card-tag">Review</span>
+                        <h3 class="card-title">One Battle After Another</h3>
+                        <p class="card-description">Paul Thomas Anderson assembles a legendary cast for a sprawling, sun-scorched American epic.</p>
+                        <a href="#" class="card-link">Read More <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="card">
+                    <img
+                        src="assets/images/MV5BMGFlMTVkMDktZGMzMC00Yjk4LWFmNzEtNTFmMzM2YzM3MWFkXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+                        alt="Wuthering Heights poster featuring Margot Robbie and Jacob Elordi"
+                        class="card-image">
+                    <div class="card-content">
+                        <span class="card-tag">Preview</span>
+                        <h3 class="card-title">Wuthering Heights</h3>
+                        <p class="card-description">Emerald Fennell reimagines Brontë's gothic romance with Margot Robbie and Jacob Elordi in a Valentine's Day release.</p>
+                        <a href="#" class="card-link">Read More <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="page-footer" role="contentinfo">
+        <p class="footer-logo">Final Film</p>
+        <p class="footer-copy">&copy; 2026 Final Film Magazine. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
